@@ -29,6 +29,7 @@ function Abertura() {
         <div>
           <h1>Vitor Assunção Silva</h1>
           <p className="resumo">Cientista da computação com foco em engenharia de dados. Uso SQL e Python para transformar dados brutos em decisões.</p>
+          <a className="botao" href="/Curriculo_Vitor_Assuncao.pdf" download>Baixar currículo (PDF)</a>
         </div>
         <CurvaDeFraude />
       </div>

@@ -34,6 +34,7 @@ A cada push na branch `main`, o GitHub Actions gera a versão final (`npm run bu
 | `src/App.jsx` | Textos, projetos e estrutura da página |
 | `src/CurvaDeFraude.jsx` | Gráfico interativo; os dados ficam na lista `captura` |
 | `src/style.css` | Cores, layout e adaptação para celular |
+| `public/Curriculo_Vitor_Assuncao.pdf` | Currículo do botão de download; para atualizar, troque o arquivo mantendo o nome |
 | `index.html` | Título, descrição e ícone da página |
 
 ## Contato
