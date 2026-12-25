@@ -27,7 +27,7 @@ npm install
 npm run dev
 ```
 
-`npm run build` gera a versão para publicar na pasta `dist`.
+A cada push na branch `main`, o GitHub Actions gera a versão final (`npm run build`) e publica no GitHub Pages.
 
 | Arquivo | Conteúdo |
 |---|---|
